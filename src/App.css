@@ -1,0 +1,13 @@
+.btn{
+
+height: 40px;
+width: 140px;
+font-size: medium;
+border-radius: 30%;
+border: none;
+}
+.btn:hover{
+background-color: black;
+color: #ffff;
+
+}
